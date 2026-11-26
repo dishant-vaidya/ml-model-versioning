@@ -1,0 +1,10 @@
+data:
+  target: isFraud
+  drop_columns:
+  - nameOrig
+  - nameDest
+  test_size: 0.2
+train:
+  max_depth: 5
+  min_samples_leaf: 10
+  random_state: 42
